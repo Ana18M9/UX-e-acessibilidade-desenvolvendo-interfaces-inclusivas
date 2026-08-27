@@ -1,1 +1,453 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+header {
+    background: #075985;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 24px;
+}
+
+
+/* =========================
+   MENU DE ACESSIBILIDADE
+========================= */
+
+nav {
+    background: white;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    border-bottom: 3px solid #ddd;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+
+/* =========================
+   BOTÕES
+========================= */
+
+button {
+    background: #0e7490;
+    color: white;
+
+    border: none;
+    border-radius: 12px;
+
+    padding: 16px 22px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #155e75;
+    transform: scale(1.03);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:focus {
+    outline: 4px solid #facc15;
+    outline-offset: 4px;
+}
+
+
+/* =========================
+   CONTEÚDO PRINCIPAL
+========================= */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+
+    margin: 40px auto;
+
+    min-height: 500px;
+}
+
+
+/* =========================
+   SEÇÃO DE BOAS-VINDAS
+========================= */
+
+.boas-vindas {
+    background: white;
+
+    padding: 35px;
+
+    margin-bottom: 35px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+}
+
+.boas-vindas h2 {
+    color: #075985;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.boas-vindas p {
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   BOTÃO DE ÁUDIO
+========================= */
+
+.ouvir {
+    background: #15803d;
+
+    padding: 18px 25px;
+
+    font-size: 22px;
+}
+
+.ouvir:hover {
+    background: #166534;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.cards {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+
+    margin-bottom: 35px;
+}
+
+.cards article {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+
+    transition: 0.2s;
+}
+
+.cards article:hover {
+    transform: translateY(-4px);
+}
+
+.cards article h2 {
+    color: #075985;
+
+    font-size: 30px;
+
+    margin-bottom: 12px;
+}
+
+.cards article p {
+    font-size: 21px;
+
+    margin-bottom: 20px;
+}
+
+.cards article button {
+    background: #15803d;
+}
+
+
+/* =========================
+   SEÇÃO DE AJUDA
+========================= */
+
+.ajuda {
+    background: #fff;
+
+    padding: 35px;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+}
+
+.ajuda h2 {
+    color: #075985;
+
+    font-size: 34px;
+
+    margin-bottom: 15px;
+}
+
+.ajuda p {
+    font-size: 22px;
+
+    margin-bottom: 20px;
+}
+
+.grande {
+    background: #15803d;
+
+    font-size: 24px;
+
+    padding: 20px 30px;
+}
+
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer {
+    background: #075985;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px 20px;
+
+    margin-top: 50px;
+}
+
+footer p {
+    font-size: 18px;
+}
+
+
+/* =========================
+   ALTO CONTRASTE
+========================= */
+
+body.contraste {
+    background: #000000;
+    color: #ffffff;
+}
+
+body.contraste header {
+    background: #000000;
+
+    color: #ffffff;
+
+    border-bottom: 3px solid #ffffff;
+}
+
+body.contraste nav {
+    background: #000000;
+
+    border-bottom: 3px solid #ffffff;
+}
+
+body.contraste .boas-vindas,
+body.contraste .cards article,
+body.contraste .ajuda {
+    background: #000000;
+
+    color: #ffffff;
+
+    border: 3px solid #ffffff;
+
+    box-shadow: none;
+}
+
+body.contraste h2,
+body.contraste .boas-vindas h2,
+body.contraste .cards article h2,
+body.contraste .ajuda h2 {
+    color: #ffff00;
+}
+
+body.contraste button {
+    background: #ffff00;
+
+    color: #000000;
+
+    border: 2px solid #ffffff;
+}
+
+body.contraste footer {
+    background: #000000;
+
+    color: #ffffff;
+
+    border-top: 3px solid #ffffff;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+   CELULARES E TABLETS
+========================= */
+
+@media (max-width: 768px) {
+
+    body {
+        font-size: 19px;
+    }
+
+    header {
+        padding: 28px 15px;
+    }
+
+    header h1 {
+        font-size: 38px;
+    }
+
+    header p {
+        font-size: 21px;
+    }
+
+    nav {
+        position: relative;
+
+        flex-direction: column;
+
+        padding: 15px;
+    }
+
+    nav button {
+        width: 100%;
+
+        min-height: 60px;
+    }
+
+    main {
+        width: 94%;
+
+        margin: 25px auto;
+    }
+
+    .boas-vindas {
+        padding: 25px;
+    }
+
+    .boas-vindas h2 {
+        font-size: 29px;
+    }
+
+    .boas-vindas p {
+        font-size: 21px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    .cards article {
+        padding: 25px;
+    }
+
+    .cards article h2 {
+        font-size: 28px;
+    }
+
+    .cards article p {
+        font-size: 20px;
+    }
+
+    .cards article button,
+    .ouvir,
+    .grande {
+        width: 100%;
+
+        min-height: 60px;
+    }
+
+    .ajuda {
+        padding: 25px;
+    }
+
+    .ajuda h2 {
+        font-size: 29px;
+    }
+}
+
+
+/* =========================
+   CELULARES PEQUENOS
+========================= */
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    header p {
+        font-size: 19px;
+    }
+
+    body {
+        font-size: 18px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    .boas-vindas,
+    .cards article,
+    .ajuda {
+        padding: 20px;
+    }
+
+    button {
+        font-size: 18px;
+
+        padding: 15px;
+    }
+}
